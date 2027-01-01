@@ -577,6 +577,7 @@ let day=today();document.addEventListener('visibilitychange',()=>{if(document.hi
 open_().then(async d=>{db=d;await load();antes=await buscar('antes')||null;if(S.ini&&!S.ini.r){migrar();await save()}render()});
 </script>
 <script src="demo.js"></script>
+<script data-goatcounter="https://uesmyhealth.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.storage?.persist?.();</script>
 </body>
 </html>
